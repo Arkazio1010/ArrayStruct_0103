@@ -30,7 +30,9 @@ int main()
     //Menampilkan data dengan perintah satu persatu
     cout << "Isi data pertama : " << datamu[0] << endl;
     cout << "Isi data kedua : " << datamu[1] << endl;
-    
+    cout << "Isi data ketiga : " << datamu[2] << endl;
+    cout << "Isi data keempat : " << datamu[3] << endl;
+    cout << "Isi data kelima : " << datamu[4] << endl;
 }
 
 
