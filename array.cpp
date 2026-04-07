@@ -33,6 +33,24 @@ int main()
     cout << "Isi data ketiga : " << datamu[2] << endl;
     cout << "Isi data keempat : " << datamu[3] << endl;
     cout << "Isi data kelima : " << datamu[4] << endl;
+    cout << endl;
+
+    cout << "Input array menggunaka for" << endl;
+    //Mengisi data melalui perulangan
+    for (int i = 0; i < 4; i++) 
+    {
+       cout << "Isikan data ke-" << i + 1 << " : ";
+       cin >> datamu[i];
+    }
+
+    cout << endl;
+
+    cout << "Tampilkan data array menggunakan for" << endl;
+    //Menampilkan data dengan perulangan
+    for (int i = 0; i < 4; i++) 
+    {
+       cout << "Data ke-" << i + 1 << " : " << datamu[i] << endl;
+    }
 }
 
 
