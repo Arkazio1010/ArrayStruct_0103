@@ -27,7 +27,10 @@ int main()
     cin >> datamu[4];
     cout << endl;
 
- 
+    //Menampilkan data dengan perintah satu persatu
+    cout << "Isi data pertama : " << datamu[0] << endl;
+    cout << "Isi data kedua : " << datamu[1] << endl;
+    
 }
 
 
