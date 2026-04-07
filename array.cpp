@@ -14,7 +14,13 @@ int main()
    dataku[1] = 200;
    cout << "Isi data kedua setelah diubah : " << dataku[1] << endl;
 
-    
+    //Mengisi data dengan perintah satu persatu
+    cout << "Isikan data pertama : ";
+    cin >> datamu[0];
+    cout << "Isi data kedua : ";
+    cin >> datamu[1];
+    cout << "Isi data ketiga : ";
+    cin >> datamu[2];
 }
 
 
